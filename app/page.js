@@ -2,7 +2,7 @@ export default function FundraiserPage() {
   const breakdown = [
     ['Chicago Marathon Entry', '£350'],
     ['Flights UK → Chicago', '£800'],
-    ['Accommodation', '£1,200'],
+    ['Accommodation', '£1,300'],
     ['Transport + Race Essentials', '£300'],
   ];
 
@@ -14,7 +14,7 @@ export default function FundraiserPage() {
 
         <div className="relative max-w-6xl mx-auto px-6 py-24 md:py-32">
           <p className="uppercase tracking-[0.3em] text-sm text-zinc-400 mb-4">
-            Chicago Marathon 2026
+            Naz (Papi) Chicago Marathon 2026
           </p>
 
           <h1 className="text-5xl md:text-7xl font-black leading-none mb-6">
@@ -27,7 +27,7 @@ export default function FundraiserPage() {
 
           <p className="text-zinc-400 text-lg leading-relaxed max-w-2xl mb-10">
             This October I’ll be running the Chicago Marathon to celebrate three
-            years sober. I’m raising £3,000 to cover marathon entry, flights,
+            years sober. I’m raising £2,750 to cover marathon entry, flights,
             accommodation, and race expenses. Any extra funds will be donated to
             a mental health association.
           </p>
@@ -43,7 +43,7 @@ export default function FundraiserPage() {
             </a>
 
             <a
-              href="https://www.instagram.com/"
+              href="https://www.instagram.com/the_runner_papi?igsh=MXhwN2F3Njlvc3E1bQ%3D%3D&utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-white/20 px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-white/5 transition inline-block text-center"
@@ -58,7 +58,7 @@ export default function FundraiserPage() {
       <section className="max-w-6xl mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           {[
-            ['Fundraising Goal', '£3,000'],
+            ['Fundraising Goal', '£2,750'],
             ['Milestone', '3 Years'],
             ['Race Distance', '26.2'],
             ['Destination', 'Chicago'],
@@ -136,7 +136,7 @@ export default function FundraiserPage() {
             <p className="text-xl font-bold uppercase tracking-wide">
               Total Goal
             </p>
-            <p className="text-3xl font-black">£3,000</p>
+            <p className="text-3xl font-black">£2.750</p>
           </div>
         </div>
       </section>
@@ -156,7 +156,7 @@ export default function FundraiserPage() {
             </p>
 
             <a
-              href="https://www.strava.com/"
+              href="https://www.strava.com/athletes/54465899?utm_source=ios_share&utm_medium=social&share_sig=D7A0CF601778434709&_branch_match_id=1499323118471496352&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXLy4pSixL1EssKNDLyczL1q9yNTUKDvcwNTRKsq8rSk1LLSrKzEuPTyrKLy9OLbJ1zijKz00FAPMjv%2Bw9AAAA"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block bg-orange-500 text-black px-6 py-3 rounded-xl font-bold"
@@ -170,7 +170,7 @@ export default function FundraiserPage() {
               Fundraising Progress
             </p>
 
-            <h2 className="text-4xl font-black mb-4">£0 / £3,000</h2>
+            <h2 className="text-4xl font-black mb-4">£0 / £2,750</h2>
 
             <p className="text-zinc-400 text-lg mb-6">
               Live donation totals will appear here once the GoFundMe campaign
